@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Render LaTeX in NotebookLM",
+  "version": "1.0",
+  "description": "NotebookLM specific LaTeX rendering",
+  "content_scripts": [
+    {
+      "matches": ["https://notebooklm.google.com/*"],
+      "js": [
+        "vendor/katex/katex.min.js",
+        "vendor/katex/contrib/auto-render.min.js",
+        "content.js"
+      ],
+      "css": ["vendor/katex/katex.min.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["vendor/katex/fonts/*"],
+      "matches": ["https://notebooklm.google.com/*"]
+    }
+  ],
+  "permissions": []
+}
