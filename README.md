@@ -1,3 +1,4 @@
+NOTE: Google seems to have fixed this problem, so this repo. is not needed (and will not be updated).
 # Notebook LaTeX Extension
 
 A simple browser extension to render LaTeX in NotebookLLM.
